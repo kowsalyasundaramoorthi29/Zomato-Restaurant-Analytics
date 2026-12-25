@@ -2,8 +2,7 @@
 Data Analytics Project exploring Bangalore restaurants using Python,Pandas and Streamlit.
 ## 🚀 Live Dashboard
 
-[Click here to view Zomato Restaurant Dashboard](PASTE_YOUR_STREAMLIT_URL_HERE)
-# Zomato Restaurant Insights and Analytics
+[View My Live Zomato Dashboard](https://zomato-restaurant-analyticsgit-w2y62ltwhckybdtqjfxbxb.streamlit.app/)
 
 ## Project Overview
 This project analyzes Zomato restaurant data to understand Bangalore's restaurant market and help customers identify affordable restaurants with good customer ratings.
